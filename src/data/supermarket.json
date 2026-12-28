@@ -1,0 +1,192 @@
+{
+  "brandName": "Ashritha Supermarket",
+  "eyebrow": "Ashritha Group · Neighborhood Flagship",
+  "hero": {
+    "headline": "Freshness You Can Feel.",
+    "headlineAccent": "Warmth You'll Come Back For.",
+    "description": "Sunlit produce courts, spotless wide aisles, and genuine hospitality — reimagining the everyday neighborhood market into a space families genuinely enjoy visiting.",
+    "image": "./images/supermarket-fresh.jpg",
+    "imageAlt": "Ashritha Supermarket fresh produce court bathed in warm morning light",
+    "highlights": [
+      { "value": "Sunrise", "label": "Freshly Dressed Displays" },
+      { "value": "6 Hubs", "label": "Neighborhood Markets (Placeholder)" },
+      { "value": "365 Days", "label": "Calm, Spotless Hospitality" }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Ashritha Supermarket",
+    "title": "Where everyday errands turn into a quiet daily pleasure.",
+    "lead": "We believe a neighborhood supermarket should feel calm, radiant, and deeply thoughtful — never rushed, crowded, or forgettable.",
+    "body": "From woven-basket harvest courts and aromatic pantry corners to warm pendant lighting and gracious floor hosts, every detail inside Ashritha Supermarket is crafted around comfort, hygiene, and the rhythm of real family life.",
+    "image": "./images/supermarket-dairy.jpg",
+    "imageAlt": "Artisan bakery loaves arranged neatly in warm natural light"
+  },
+  "storyMissionVision": {
+    "eyebrow": "Heart, Story & Direction",
+    "title": "What Moves Us Every Morning",
+    "cards": [
+      {
+        "label": "Our Story",
+        "title": "From One Doorstep to Many",
+        "body": "Born as a humble family venture (placeholder founding story, 2008), Ashritha Supermarket earned its reputation through quiet consistency — greeting neighbors by name and setting the bar higher every single morning.",
+        "image": "./images/hero-group.jpg",
+        "imageAlt": "Sunlit Ashritha Group flagship atrium representing our heritage"
+      },
+      {
+        "label": "Our Mission",
+        "title": "Make Fresh Feel Effortless",
+        "body": "To create immaculate, joy-filled neighborhood markets where every family experiences dependable freshness, honest standards, and unhurried respect on every visit.",
+        "image": "./images/market-fruits.jpg",
+        "imageAlt": "Colorful farmers market produce display glowing in natural daylight"
+      },
+      {
+        "label": "Our Vision",
+        "title": "Redefining Local Retail",
+        "body": "To become the region's most loved modern grocery destination — celebrated for inspiring interiors, enduring grower partnerships, and warmth that lasts across generations.",
+        "image": "./images/market-aisle-2.jpg",
+        "imageAlt": "Expansive modern organic market interior with bright airy sightlines"
+      }
+    ]
+  },
+  "infrastructure": {
+    "eyebrow": "Spaces & Architecture",
+    "title": "Crafted for calm aisles, crisp light, and effortless flow.",
+    "description": "Every Ashritha store follows a human-first architectural layout — replacing harsh glare and cramped corridors with natural warmth, intelligent cooling, and generous breathing room.",
+    "image": "./images/supermarket-home.jpg",
+    "imageAlt": "Modern wide supermarket aisle with bright lighting and orderly bays",
+    "features": [
+      {
+        "number": "01",
+        "title": "Climate-Smart Fresh Courts",
+        "description": "Precision-cooled produce and dairy zones lock in peak crispness, natural color, and garden aroma from dawn till close."
+      },
+      {
+        "number": "02",
+        "title": "Generous, Clutter-Free Aisles",
+        "description": "Thoughtfully spaced walkways and intuitive signage let elders, parents, and children glide through every corner with ease."
+      },
+      {
+        "number": "03",
+        "title": "Daylight-Tuned Interiors",
+        "description": "Warm architectural pendants bring out real textures and natural vibrance without cold, sterile warehouse lighting."
+      },
+      {
+        "number": "04",
+        "title": "Graceful Checkout Flow",
+        "description": "Calm billing desks, ergonomic counters, and attentive staff ensure every visit ends as smoothly as it began."
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "The Ashritha Feeling",
+    "title": "Four quiet touches you notice the moment you walk in.",
+    "pillars": [
+      {
+        "step": "I",
+        "title": "The Dawn Reset",
+        "description": "Before the very first welcome, every aisle is polished, produce baskets are misted fresh, and bakery counters glow warm."
+      },
+      {
+        "step": "II",
+        "title": "People Who Notice",
+        "description": "Poised, friendly floor hosts lend a hand cheerfully — whether guiding you to a bay or carrying a heavy basket."
+      },
+      {
+        "step": "III",
+        "title": "Effortless Rhythm",
+        "description": "Clear visual zoning and serene proportions replace decision fatigue with a calm, restorative shopping pace."
+      },
+      {
+        "step": "IV",
+        "title": "Visible Hygiene",
+        "description": "Gleaming stone floors, sealed display counters, and immaculate storage reflect our deep respect for every household."
+      }
+    ]
+  },
+  "commitments": {
+    "eyebrow": "Our Standard of Care",
+    "title": "Promises woven into every corner of the store.",
+    "items": [
+      {
+        "title": "Hand-Checked Daily",
+        "description": "Multi-stage visual freshness checks ensure only vibrant, carefully handled displays greet our guests."
+      },
+      {
+        "title": "Spotless Always",
+        "description": "Continuous floor care, fresh air circulation, and sanitized surfaces maintained open-to-close."
+      },
+      {
+        "title": "Honest in Every Detail",
+        "description": "Transparent standards, calibrated precision, and straightforward courtesy you can count on."
+      },
+      {
+        "title": "Rooted With Neighbors",
+        "description": "Building lasting goodwill with local farmers, artisans, and multi-generational families."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Look Inside",
+    "title": "Moments from the Market Floor",
+    "subtitle": "Light, texture, color, and calm — tap any frame to explore it full-screen.",
+    "photos": [
+      {
+        "src": "./images/supermarket-fresh.jpg",
+        "caption": "Morning Harvest Court",
+        "detail": "Natural warmth, woven baskets, and vibrant color welcoming the day."
+      },
+      {
+        "src": "./images/supermarket-pantry.jpg",
+        "caption": "The Spice & Grain Atelier",
+        "detail": "Earthy aromas and rich heritage tones curated for everyday kitchens."
+      },
+      {
+        "src": "./images/supermarket-dairy.jpg",
+        "caption": "Warm Oven Craft",
+        "detail": "Golden artisan crusts and comforting textures dressed fresh each morning."
+      },
+      {
+        "src": "./images/market-fruits.jpg",
+        "caption": "Seasonal Orchard & Market Table",
+        "detail": "Hand-selected seasonal fruit and produce bathed in natural morning light."
+      },
+      {
+        "src": "./images/market-veggies.jpg",
+        "caption": "Chilled Freshness Court",
+        "detail": "Wide, spotless refrigerated produce walkways built for effortless browsing."
+      },
+      {
+        "src": "./images/market-aisle-2.jpg",
+        "caption": "Bright Modern Interior",
+        "detail": "Spacious architectural ceiling heights and warm lighting across the flagship floor."
+      }
+    ]
+  },
+  "locations": {
+    "eyebrow": "Visit Our Neighborhoods",
+    "title": "Step Into an Ashritha Supermarket",
+    "note": "Demo A and Demo B are placeholder entries — replace with verified store addresses, opening hours, and contact numbers before launch.",
+    "stores": [
+      {
+        "name": "Demo A",
+        "city": "To be supplied",
+        "address": "Demo A — Address to be supplied",
+        "hours": "Opening hours to be supplied",
+        "phone": "Phone number to be supplied",
+        "email": "Email to be supplied",
+        "image": "./images/store-demo-a.jpg",
+        "imageAlt": "Demo A supermarket interior aisle placeholder photograph"
+      },
+      {
+        "name": "Demo B",
+        "city": "To be supplied",
+        "address": "Demo B — Address to be supplied",
+        "hours": "Opening hours to be supplied",
+        "phone": "Phone number to be supplied",
+        "email": "Email to be supplied",
+        "image": "./images/store-demo-b.jpg",
+        "imageAlt": "Demo B supermarket interior aisle placeholder photograph"
+      }
+    ]
+  }
+}

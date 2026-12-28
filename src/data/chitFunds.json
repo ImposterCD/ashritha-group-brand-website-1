@@ -1,0 +1,183 @@
+{
+  "brandName": "Ashritha Chit Funds",
+  "eyebrow": "Ashritha Group · Community Financial Stewardship",
+  "hero": {
+    "headline": "Disciplined Saving.",
+    "headlineAccent": "Steadfast Trust.",
+    "description": "An institution built on clarity, statutory accountability, and long-standing community relationships — helping families and enterprises plan their milestones with confidence.",
+    "image": "./images/hero-group.jpg",
+    "imageAlt": "Ashritha Chit Funds contemporary glass and marble corporate atrium bathed in warm light",
+    "highlights": [
+      { "value": "Open-Book", "label": "Documented Governance" },
+      { "value": "4", "label": "Advisory Branches (Placeholder)" },
+      { "value": "Structured", "label": "Transparent Process" }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Ashritha Chit Funds",
+    "title": "A modern financial house anchored in timeless community discipline.",
+    "lead": "Ashritha Chit Funds exists to bring structured governance, personal respect, and crystal-clear communication to traditional community savings.",
+    "body": "For households preparing for life's milestones and local businesses seeking dependable discipline, trust is never assumed — it is earned through punctual schedules, transparent documentation, calm advisory spaces, and direct accountability at every branch.",
+    "image": "./images/chitfunds-lounge.jpg",
+    "imageAlt": "Ashritha Chit Funds private walnut advisory lounge with deep accent walls and linen seating"
+  },
+  "storyMissionVision": {
+    "eyebrow": "Identity & Purpose",
+    "title": "Brand Story, Mission & Vision",
+    "cards": [
+      {
+        "label": "Brand Story",
+        "title": "Built on Family Accountability",
+        "body": "Established to extend the Ashritha Group's everyday trust into long-term financial planning (placeholder founding story, 2013), our chit fund institution prioritizes personal clarity over noisy complexity.",
+        "image": "./images/hero-group.jpg",
+        "imageAlt": "Sunlit Ashritha Group corporate atrium reflecting enduring trust"
+      },
+      {
+        "label": "Our Mission",
+        "title": "Clarity in Every Commitment",
+        "body": "To administer transparent, well-documented community savings groups with punctual schedules, dignified member guidance, and strict adherence to applicable statutory frameworks.",
+        "image": "./images/chit-meeting-a.jpg",
+        "imageAlt": "Clean minimalist advisory room designed for clear member conversations"
+      },
+      {
+        "label": "Our Vision",
+        "title": "An Enduring Benchmark of Trust",
+        "body": "To stand as the region's most respected name in responsible chit fund stewardship — recognized across generations for fairness, discretion, and reliability.",
+        "image": "./images/chit-meeting-b.jpg",
+        "imageAlt": "Modern executive conference room symbolizing long-term stewardship"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Overview of Services",
+    "title": "Structured community savings shaped around real life.",
+    "subtitle": "A conceptual overview of how Ashritha Chit Funds supports diverse household and entrepreneurial goals.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Household Savings Chits",
+        "description": "Designed to nurture steady monthly saving habits for families building dependable reserves over time with calm, predictable structure."
+      },
+      {
+        "number": "02",
+        "title": "Education & Milestone Chits",
+        "description": "Focused community groups oriented toward significant family moments — higher education, celebrations, home improvements, and planned commitments."
+      },
+      {
+        "number": "03",
+        "title": "Business & Enterprise Chits",
+        "description": "Disciplined pooling frameworks supporting local shopkeepers, professionals, and growing enterprises seeking organized liquidity cycles."
+      },
+      {
+        "number": "04",
+        "title": "Dedicated Member Advisory",
+        "description": "Personal branch-level guidance ensuring every subscriber clearly understands group rules, auction conduct, documentation, and timelines."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Process Overview",
+    "title": "How Chit Funds Work",
+    "subtitle": "Four straightforward stages rooted in mutual participation and documented fairness.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Group Formation",
+        "description": "A fixed number of members come together under a structured, registered group with clearly agreed duration and rules."
+      },
+      {
+        "step": "02",
+        "title": "Regular Monthly Contribution",
+        "description": "Members contribute consistently on a set monthly schedule, building collective strength and personal saving discipline."
+      },
+      {
+        "step": "03",
+        "title": "Transparent Monthly Auction",
+        "description": "A documented auction selects the prized subscriber for the cycle, while applicable discounts are equitably shared as dividends."
+      },
+      {
+        "step": "04",
+        "title": "Documented Disbursement",
+        "description": "Following verification formalities, the prized amount is disbursed transparently through formal banking channels."
+      }
+    ]
+  },
+  "values": {
+    "eyebrow": "Company Values & Customer Commitment",
+    "title": "Principles that safeguard every relationship.",
+    "items": [
+      {
+        "title": "Statutory Discipline",
+        "description": "Operations anchored in documented compliance norms, formal record-keeping, and clear member agreements."
+      },
+      {
+        "title": "Open-Book Transparency",
+        "description": "Every auction schedule, meeting record, and member statement is communicated plainly with zero hidden ambiguity."
+      },
+      {
+        "title": "Respect & Discretion",
+        "description": "Private consultation rooms and dignified advisory conversations protect member privacy at every step."
+      },
+      {
+        "title": "Punctual Stewardship",
+        "description": "Consistent calendars and accountable branch teams foster lasting multi-generational confidence."
+      }
+    ]
+  },
+  "infrastructure": {
+    "eyebrow": "Office & Infrastructure Showcase",
+    "title": "Calm, private spaces built for serious conversations.",
+    "description": "Our corporate advisory centers are intentionally designed away from noisy retail traffic — combining warm timber, acoustic privacy, organized archives, and welcoming reception lounges.",
+    "image": "./images/chitfunds-lounge.jpg",
+    "imageAlt": "Private consultation lounge inside Ashritha Chit Funds featuring walnut table and soft linen chairs",
+    "features": [
+      {
+        "number": "01",
+        "title": "Private Advisory Suites",
+        "description": "Acoustically calm meeting rooms where families and business owners can review group documentation comfortably and confidentially."
+      },
+      {
+        "number": "02",
+        "title": "Dedicated Auction Halls",
+        "description": "Well-structured seating and transparent display boards supporting orderly, dignified monthly auction proceedings."
+      },
+      {
+        "number": "03",
+        "title": "Secure Record & Compliance Rooms",
+        "description": "Systematically indexed archives preserving statutory documents, minutes, and historical group ledgers responsibly."
+      },
+      {
+        "number": "04",
+        "title": "Welcoming Member Reception",
+        "description": "Uncluttered waiting lounges and attentive relationship desks designed to make every branch visit reassuring and unhurried."
+      }
+    ]
+  },
+  "locations": {
+    "eyebrow": "Branch Locations & Contact",
+    "title": "Visit an Ashritha Chit Funds Branch",
+    "note": "Demo Branch A and Demo Branch B are placeholder entries — replace with verified branch addresses, hours, and contact details before launch. Operations are subject to applicable Chit Funds Act regulations.",
+    "branches": [
+      {
+        "name": "Demo Branch A",
+        "city": "To be supplied",
+        "address": "Demo Branch A — Address to be supplied",
+        "hours": "Operating hours to be supplied",
+        "phone": "Phone number to be supplied",
+        "email": "Email to be supplied",
+        "image": "./images/chit-meeting-a.jpg",
+        "imageAlt": "Demo Branch A advisory meeting room placeholder"
+      },
+      {
+        "name": "Demo Branch B",
+        "city": "To be supplied",
+        "address": "Demo Branch B — Address to be supplied",
+        "hours": "Operating hours to be supplied",
+        "phone": "Phone number to be supplied",
+        "email": "Email to be supplied",
+        "image": "./images/chit-meeting-b.jpg",
+        "imageAlt": "Demo Branch B executive consultation suite placeholder"
+      }
+    ]
+  }
+}

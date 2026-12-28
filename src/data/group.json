@@ -1,0 +1,20 @@
+{
+  "name": "Ashritha Group",
+  "founded": "2008 (Placeholder)",
+  "tagline": "Two Pillars. One Enduring Legacy.",
+  "placeholderNotice": "Representative placeholder copy, branch addresses, and contact numbers are used in this frontend showcase until verified corporate records are supplied.",
+  "businesses": [
+    {
+      "id": "supermarket",
+      "label": "Ashritha Supermarket",
+      "shortLabel": "Supermarket",
+      "descriptor": "Everyday Freshness & Neighborhood Hospitality"
+    },
+    {
+      "id": "chitfunds",
+      "label": "Ashritha Chit Funds",
+      "shortLabel": "Chit Funds",
+      "descriptor": "Regulated Community Savings & Stewardship"
+    }
+  ]
+}
