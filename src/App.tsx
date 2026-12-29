@@ -143,7 +143,7 @@ export function App() {
             }`}
           />
           <div className="relative z-10 flex flex-col items-center gap-4 text-center animate-curtain-label">
-            <BrandMark variant={transitionTarget} className="w-16 h-16 shadow-2xl" />
+            <BrandMark variant={transitionTarget} className="w-24 h-24 rounded-2xl p-1.5 shadow-2xl" />
             <div>
               <p
                 className={`text-[11px] uppercase tracking-[0.28em] font-semibold ${
